@@ -1,0 +1,3 @@
+git add tarea1.txt
+git commit -m "tarea1: crear un archivo tarea1.txt"
+git push origin main
